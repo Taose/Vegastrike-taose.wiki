@@ -9,3 +9,7 @@ As you will note, everything is lumped in together, data and all, mostly for eas
 Needless to say, to prevent a lot of running around, I am going to provide the information here:
 
 [Stack Overflow](http://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository/13738951#13738951)
+
+#Checking out the Experimental Branch
+
+The experimental branch is the unstable version, it's not guaranteed to work or even compile and it's where much testing is done. 
