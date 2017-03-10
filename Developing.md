@@ -40,3 +40,11 @@ This isn't an exact science there will obviously be exceptions, this is an open 
 # Designing / Image Editing
 
 You may have found that you cannot open all of the files flat out, the files are not necessarily buggy, they have just been edited in a specific way. In this case they need a "DDS" plug-in. Gimp needs to have this installed. On linux distributions it can simply be installed from the main repositories as "gimp-dds". 
+
+To save an image, it requires following a simple process after installing gimp-dds. 
+ 
+ 1. Save a copy of the original image in its original file type. 
+ 2. "Export As" a copy of the original image in the .dds file type
+ 3. Use an appropriate "compression" ([more information](https://wiki.vega-strike.org/Development:Graphics_Requirements))
+ 4. Export
+ 5. Rename the resulting file from "image_name.dss" to "image_name.image" (or if appropriate) "texture_name.texture"
