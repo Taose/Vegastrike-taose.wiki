@@ -14,12 +14,14 @@ Needless to say, to prevent a lot of running around, I am going to provide the i
 
 The experimental branch is the unstable version, it's not guaranteed to work or even compile and it's where much testing is done. 
 
-# Style
+# Coding
+
+## Style
 To our knowledge no thought has been given to style until now and it shows. Primarily style should follow the Allman/Ansi style, this style is often more familiar to newer programmers, typically more readable and further guards against some of the most common mistakes a programmer may make. 
 
 While this won't (for now) be religiously enforced, it is a good idea to keep it in mind. 
 
-# Development Flow
+## Development Flow
 
  1. Identify the problem and propose a solution.
  2. Clone/pull/fetch Experimental/Master depending on your needs (the source code that you are working from)
@@ -34,3 +36,7 @@ While this won't (for now) be religiously enforced, it is a good idea to keep it
  11. If approved code will be merged with the experimental branch. 
 
 This isn't an exact science there will obviously be exceptions, this is an open source project after all. These are really expectations rather than "rules". Hopefully following this development flow will help us catch more bugs/errors and prevent broken code from being merged. 
+
+# Designing / Image Editing
+
+You may have found that you cannot open all of the files flat out, the files are not necessarily buggy, they have just been edited in a specific way. In this case they need a "DDS" plug-in. Gimp needs to have this installed. On linux distributions it can simply be installed from the main repositories as "gimp-dds". 
