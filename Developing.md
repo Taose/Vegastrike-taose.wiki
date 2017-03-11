@@ -39,12 +39,15 @@ This isn't an exact science there will obviously be exceptions, this is an open 
 
 # Designing / Image Editing
 
-You may have found that you cannot open all of the files flat out, the files are not necessarily buggy, they have just been edited in a specific way. In this case they need a "DDS" plug-in. Gimp needs to have this installed. On linux distributions it can simply be installed from the main repositories as "gimp-dds". 
+Gathering new and updating existing artwork is a priority for this fork and any contributors will be welcomed. In order to make it easier for you we will attempt to counter some of the most common barriers to developing in Vegastrike. 
 
-To save an image, it requires following a simple process after installing gimp-dds. 
- 
- 1. Save a copy of the original image in its original file type. 
- 2. "Export As" a copy of the original image in the .dds file type
- 3. Use an appropriate "compression" ([more information](https://wiki.vega-strike.org/Development:Graphics_Requirements))
- 4. Export
- 5. Rename the resulting file from "image_name.dss" to "image_name.image" (or if appropriate) "texture_name.texture"
+## File Formats
+
+**.image**, **.texture**, **.cube**; Vega Strike makes use of the proprietary [.dds](https://en.wikipedia.org/wiki/DirectDraw_Surface) format (in apparent contravention of Open Source design objectives). The best way to access these files freely and quickly is by making use of GIMP's [gimp-dds](http://registry.gimp.org/node/70) plugin. These files are _exported_ as .dds, but are renamed to .image, .texture or .cube later on. Though there are some special conditions. 
+
+.image, is usually reserved for **sprites** and, HUD interfaces and so on. These often have translucent or sometimes completely transparent parts but the gimp-dds plugin doesn't do a good job of saving these files. An excellent job of opening and editing them however. The best advice is to export them as .png files (preferably flattened as .dds doesn't like layers). 
+
+Once exported they can then be converted through nvcompress, better known as the Nividia Texture Tools (yes, another proprietary software) though can be obtained as libnvtt-bin on linux distributions, which are "non-free" but provided for personal use. 'nvcompress' takes three arguments. The compression (which will depend highly on how much transparency you need or want). The input file. The output file, which of course can be given it's final name such as .image. 
+
+## Proprietary Software
+It is unfortunately, not possibly to interact with some of these materials without making use of proprietary software. While they do not necessarily require being paid for, it is an unfortunate side effect of not being observant of licences and the standard will need to be converted to something more Open Source friendly. 
