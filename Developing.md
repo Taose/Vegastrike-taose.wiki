@@ -41,6 +41,10 @@ This isn't an exact science there will obviously be exceptions, this is an open 
 
 Gathering new and updating existing artwork is a priority for this fork and any contributors will be welcomed. In order to make it easier for you we will attempt to counter some of the most common barriers to developing in Vegastrike. 
 
+**Preferred Software**: [GIMP](http://www.gimp.org)
+
+While not the most sophisticated software in the world, it is free and open source inline with Vega Strike guidance. Other software such as Adobe's Photoshop or Autodesk's Maya or Nvidia's Compression tools may often provide a better solution but unfortunately cannot be supported as a preferred developing software for this project, but this does not restrict you from using it so long as you have the appropriate licence. 
+
 ## File Formats
 
 **.image**, **.texture**, **.cube**; Vega Strike makes use of the proprietary [.dds](https://en.wikipedia.org/wiki/DirectDraw_Surface) format (in apparent contravention of Open Source design objectives). The best way to access these files freely and quickly is by making use of GIMP's [gimp-dds](http://registry.gimp.org/node/70) plugin. These files are _exported_ as .dds, but are renamed to .image, .texture or .cube later on. Though there are some special conditions. 
