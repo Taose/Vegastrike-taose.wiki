@@ -41,7 +41,9 @@ This isn't an exact science there will obviously be exceptions, this is an open 
 
 Gathering new and updating existing artwork is a priority for this fork and any contributors will be welcomed. In order to make it easier for you we will attempt to counter some of the most common barriers to developing in Vegastrike. 
 
-**Preferred Software**: [GIMP](http://www.gimp.org)
+**Preferred Software**
+- [GIMP](http://www.gimp.org)
+- [Nvidia Texture Tools :: nvcompress](https://github.com/castano/nvidia-texture-tools/blob/master)
 
 While not the most sophisticated software in the world, it is free and open source inline with Vega Strike guidance. Other software such as Adobe's Photoshop or Autodesk's Maya or Nvidia's Compression tools may often provide a better solution but unfortunately cannot be supported as a preferred developing software for this project, but this does not restrict you from using it so long as you have the appropriate licence. 
 
@@ -51,7 +53,7 @@ While not the most sophisticated software in the world, it is free and open sour
 
 .image, is usually reserved for **sprites** and, HUD interfaces and so on. These often have translucent or sometimes completely transparent parts but the gimp-dds plugin doesn't do a good job of saving these files. An excellent job of opening and editing them however. The best advice is to export them as .png files (preferably flattened as .dds doesn't like layers). 
 
-Once exported they can then be converted through nvcompress, better known as the Nividia Texture Tools (yes, another proprietary software) though can be obtained as libnvtt-bin on linux distributions, which are "non-free" but provided for personal use. 'nvcompress' takes three arguments. The compression (which will depend highly on how much transparency you need or want). The input file. The output file, which of course can be given it's final name such as .image. 
+Once exported they can then be converted through nvcompress, better known as the Nividia Texture Tools (yes, another proprietary software) though can be obtained as libnvtt-bin on linux distributions, which are under an [MIT licence](https://github.com/castano/nvidia-texture-tools/blob/master/LICENSE). 'nvcompress' takes three arguments. The compression (which will depend highly on how much transparency you need or want). The input file. The output file, which of course can be given it's final name such as .image. 
 
 ## Proprietary Software
 It is unfortunately, not possibly to interact with some of these materials without making use of proprietary software. While they do not necessarily require being paid for, it is an unfortunate side effect of not being observant of licences and the standard will need to be converted to something more Open Source friendly. 
