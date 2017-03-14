@@ -1,16 +1,26 @@
+# Contents
+1. [Getting Involved](https://github.com/Taose/Vegastrike-taose/wiki/Developing#getting-involved)
+ 1. [Getting a Specific Directory](https://github.com/Taose/Vegastrike-taose/wiki/Developing#getting-a-specific-directory)
+ 2. [Checkout the Experimental Branch](https://github.com/Taose/Vegastrike-taose/wiki/Developing#checkout-out-the-expermental-branch)
+2. [Coding](https://github.com/Taose/Vegastrike-taose/wiki/Developing#coding)
+ 1. [Style](https://github.com/Taose/Vegastrike-taose/wiki/Developing#style)
+ 2. [Flow](https://github.com/Taose/Vegastrike-taose/wiki/Developing#development-flow)
+3. [Design & Art](https://github.com/Taose/Vegastrike-taose/wiki/Developing#designing--image-editing)
+ 1. [File Formats](https://github.com/Taose/Vegastrike-taose/wiki/Developing#file-formats)
+
 # Getting involved
 
 Don't ask, just do. Follow the issues, add issues, enjoy and thank you for your interest. 
 
 
-# Getting a specific directory
+## Getting a specific directory
 As you will note, everything is lumped in together, data and all, mostly for easy running and playing. However for devs, this is not ideal. For those devs, if you haven't already installed git, you should probably [learn](http://learngitbranching.js.org/). 
 
 Needless to say, to prevent a lot of running around, I am going to provide the information here:
 
 [Stack Overflow](http://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository/13738951#13738951)
 
-#Checking out the Experimental Branch
+## Checking out the Experimental Branch
 
 The experimental branch is the unstable version, it's not guaranteed to work or even compile and it's where much testing is done. 
 
