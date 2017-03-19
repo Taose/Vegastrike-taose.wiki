@@ -65,6 +65,8 @@ While not the most sophisticated software in the world, it is free and open sour
 
 Once exported they can then be converted through nvcompress, better known as the Nividia Texture Tools (yes, another proprietary software) though can be obtained as libnvtt-bin on linux distributions, which are under an [MIT licence](https://github.com/castano/nvidia-texture-tools/blob/master/LICENSE). 'nvcompress' takes three arguments. The compression (which will depend highly on how much transparency you need or want). The input file. The output file, which of course can be given it's final name such as .image. 
 
+Many of the sprites appear to only work successfully with BC3 or lower. 
+
 ## Proprietary Software
 It is unfortunately, not possibly to interact with some of these materials without making use of proprietary software. While they do not necessarily require being paid for, it is an unfortunate side effect of not being observant of licences and the standard will need to be converted to something more Open Source friendly. 
 
