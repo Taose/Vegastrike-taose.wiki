@@ -2,4 +2,5 @@
 
 # Developing
    [Main Article](https://github.com/Taose/Vegastrike-taose/wiki/Developing)
+
 Wanna develop for us? You're more than welcome please, fire up a branch!
