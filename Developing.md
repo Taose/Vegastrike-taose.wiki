@@ -27,6 +27,7 @@ The experimental branch is the unstable version, it's not guaranteed to work or 
 # Coding
 1. **Software** - [Full Article](https://github.com/Taose/Vegastrike-taose/wiki/Coding-Software)
 2. **Coding Style** - [Full Article](https://github.com/Taose/Vegastrike-taose/wiki/Coding-Style)
+3. **Commenting and Documenting** - [Full Article](https://github.com/Taose/Vegastrike-taose/wiki/Coding---Commenting-and-Documenting)
 
 ## Development Flow
 
