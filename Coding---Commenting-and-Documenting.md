@@ -23,5 +23,30 @@ Vega Strike makes use of three commenting syntax.
 
 Any comment should not describe what the code is doing or how it is doing it, that should be mostly be apparent. Instead the comment should focus on what the code is for and why it's done that way. It is preferable to follow Doxygen manuals here. 
 
+# Basic Layout Example
+```
+/**
+ * Licence: GNU v.3 (link)
+ * Description: What is happening in this file and if necessary, what isn't happening.
+**/
+
+/** Function Description **/
+double buying(int vegetable, int count)
+{
+  /**
+    \param vegetable The vegetable that the customer picked up.
+    \param count The number of said vegetables that were picked up.
+    \return The total cost of the vegetables. 
+  **/
+   
+   /** Local variable defining the cost of a carrot. **/
+   double carrotCost = 9.99;
+
+   ....
+
+   return cost;
+}
+```
+
 # Extra Resources
 [Improving Software](https://improvingsoftware.com/2011/06/27/5-best-practices-for-commenting-your-code/)
