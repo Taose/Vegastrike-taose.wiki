@@ -26,11 +26,7 @@ The experimental branch is the unstable version, it's not guaranteed to work or 
 
 # Coding
 1. **Software** - [Full Article](https://github.com/Taose/Vegastrike-taose/wiki/Coding-Software)
-
-## Style
-To our knowledge no thought has been given to style until now and it shows. Primarily style should follow the Allman/Ansi style, this style is often more familiar to newer programmers, typically more readable and further guards against some of the most common mistakes a programmer may make. 
-
-While this won't (for now) be religiously enforced, it is a good idea to keep it in mind. 
+2. **Coding Style** - [Full Article](https://github.com/Taose/Vegastrike-taose/wiki/Coding-Style)
 
 ## Development Flow
 
