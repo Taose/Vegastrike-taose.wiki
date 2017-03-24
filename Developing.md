@@ -27,10 +27,10 @@ The experimental branch is the unstable version, it's not guaranteed to work or 
 # Coding
 
 ## Preferred Software
--**Notepad++**
--**Kate**
--**Geany**
--**Most IDE's**
+- **Notepad++**
+- **Kate**
+- **Geany**
+- **Most IDE's**
 
 Software that we do not support
 -**Visual Studio** - Promotes Microsoft-centric programming (bad for cross platform). 
