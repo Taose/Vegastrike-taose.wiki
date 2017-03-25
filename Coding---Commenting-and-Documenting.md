@@ -4,7 +4,7 @@ For the love of all that is sacred YES. The more comments the better. In proprie
 
 Therefore it is extremely important to comment and document as you go but there is such a thing as bad commenting. Comments that do not actually explain the why and the how for example, but do explain the what and the when (which is often already apparent) are examples of bad comments. 
 
-Most comments can be avoided by adhering to naming variables properly and making sure the code is properly factored. If there is a need for a lot of comments, it is likely that the code needs to be refactored to be more readable. 
+As a final word on the matter, comments should never be necessary. With proper naming and proper care, code should read like good book. The comments however are there to explain the why and wherefores of the code, the reasons behind making code a certain way for example compared to other ways or simply to express elegant or otherwise hard to read code in another way. C++ doesn't always make for pleasant reading in the shortest amount of code. If there is a need for lots of comments, it might be better to refactor and reorganize the code to be more understandable from a human perspective.  
 
 # Doxygen
 [_The Manual_](http://www.stack.nl/~dimitri/doxygen/manual/)
