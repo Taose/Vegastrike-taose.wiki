@@ -16,8 +16,9 @@ Lead Developer
 
 Programmers
 - Alexander Rawass <alexannika@users.sourceforge.net>
-- Patrick Horn
 - Alan Shieh
+- Patrick Horn
+- Stephane Vaxelaire <svax@free.fr>
 
 Art & Design
 - Daniel Horn
