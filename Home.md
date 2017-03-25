@@ -7,3 +7,26 @@
    [Main Article](https://github.com/Taose/Vegastrike-taose/wiki/Developing)
 
 Wanna develop for us? You're more than welcome please, fire up a branch!
+
+# Credits and Thanks
+
+### The Original Vega Strike Developers
+Lead Developer
+- Daniel Horn <hellcatv@hotmail.com>
+
+Programmers
+- Alexander Rawass <alexannika@users.sourceforge.net>
+- Patrick Horn
+- Alan Shieh
+
+Art & Design
+- Daniel Horn
+- H.E. Day
+- James Carthew
+
+### Additional Contributions
+- Don Edwards
+- John van Vilet
+- Bob Hedgewood
+- NASA USGS and NASA JPL
+
