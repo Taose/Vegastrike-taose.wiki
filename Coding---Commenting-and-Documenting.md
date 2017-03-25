@@ -50,3 +50,4 @@ double buying(int vegetable, int count)
 
 # Extra Resources
 [Improving Software](https://improvingsoftware.com/2011/06/27/5-best-practices-for-commenting-your-code/)
+[How to Document Code](https://www.linux.com/news/how-document-your-code)
