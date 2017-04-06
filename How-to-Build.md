@@ -16,9 +16,9 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 
 ## Pre-requisites
 1. You may require `sudo` level access in order to get a number of the pre-requisites.
-2. Install cmake, compilers, python
+2. Install cmake, compilers, python and various other necessary stuff.
 
-        `sudo dnf install cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel `
+        `sudo dnf install git, cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel `
 
 
 ## Instructions
