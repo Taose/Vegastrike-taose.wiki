@@ -18,7 +18,7 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 1. You may require `sudo` level access in order to get a number of the pre-requisites.
 2. Install cmake, compilers, python and various other necessary stuff.
 
-        `sudo dnf install git, cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel `
+       sudo dnf install git, cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel 
 
 
 ## Instructions
@@ -28,23 +28,23 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 3. Check if `git` is installed, it is usually installed by default. If not, install it.
 4. Clone Vegastrike-taose by typing: 
 
-        `git clone https://github.com/Taose/Vegastrike-taose.git`
+       git clone https://github.com/Taose/Vegastrike-taose.git
 
    this will download all the data and the necessary engine files. Wait until fully completed.
 5. Descend into Vegastrike-taose/engine
 
-        `cd Vegastrike-taose/engine`
+       cd Vegastrike-taose/engine
 
 6. Create a directory called 'build'
 
-        `mkdir build`
+       mkdir build
 
 7. Descend into 'build'
 
-        `cd build`
+       cd build
 
 8. Now activate cmake.
 
-        `cmake ../`
+       cmake ../
 
 ... [to be written]
