@@ -20,6 +20,9 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 
        sudo dnf install git, cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel 
 
+### Additional
+1. Vega Strike may require Python2 rather than Python3. Make sure to install the relevant Python2 and Python2-devel packages.  [Fedora Project](https://fedoraproject.org/wiki/Changes/Python_3_as_Default#Current_status)
+
 
 ## Instructions
 
