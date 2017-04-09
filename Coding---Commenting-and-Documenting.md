@@ -39,14 +39,21 @@ double buying(int vegetable, int count)
     \return The total cost of the vegetables. 
   **/
    
-   /** Local variable defining the cost of a carrot. **/
-   double carrotCost = 9.99;
+   /** Local variable defining the cost of a carrot with the least amount of memory. **/
+   float carrotCost = 9.99;
 
    ....
 
    return cost;
 }
 ```
+
+# Commit Messages
+Commit messages should be informative. They should say, what the type of problem is, when and where it occurs, a brief description of how it was fixed. 
+
+        [type][short path to file][stage reached]Title; Description of the problem; What you did to solve it; Optional Contact details
+
+        [Warning][src/main.cpp][make]Narrowing from Double to Float; Warning displayed in GCC on line 92 whereby a function elsewhere was expecting a float but was being give a double. Decided that the function parameter needed to be changed to accept the increase in memory, so change the parameter from float to double as the variable needed more precision.
 
 # Extra Resources
 [Improving Software](https://improvingsoftware.com/2011/06/27/5-best-practices-for-commenting-your-code/)
