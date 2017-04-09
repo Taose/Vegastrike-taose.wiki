@@ -7,6 +7,7 @@
  2. [Flow](https://github.com/Taose/Vegastrike-taose/wiki/Developing#development-flow)
 3. [Design & Art](https://github.com/Taose/Vegastrike-taose/wiki/Developing#designing--image-editing)
  1. [File Formats](https://github.com/Taose/Vegastrike-taose/wiki/Developing#file-formats)
+4. [Policies](https://github.com/Taose/Vegastrike-taose/wiki/Developing#file-formats)
 
 # Getting involved
 
@@ -69,3 +70,10 @@ Many of the sprites appear to only work successfully with BC3 or lower.
 It is unfortunately, not possibly to interact with some of these materials without making use of proprietary software. While they do not necessarily require being paid for, it is an unfortunate side effect of not being observant of licences and the standard will need to be converted to something more Open Source friendly. 
 
 Such as: [KTX](https://www.khronos.org/opengles/sdk/tools/KTX/)
+
+# Policies
+
+## Newbie Developers
+Older Developers should assist and induct newbie developers _slowly_. If they're work doesn't compile, that's their problem, if it doesn't compile or introduces bugs, then the commits can be returned, but if it does compile and doesn't introduce bugs but it doesn't meet our standards through one way or another, the older developer should take care of those matters and give an extremely friendly pointer to how we usually do things. (Extreme care must be taken).
+
+Over time, newbie developers will get used to how things are done, be less prone to repeating their mistakes, ask questions, propose better ways of doing things. It is important for us to have good solid reasoning for the things we do and how we do them and it is extremely important to be newbie friendly. 
