@@ -21,12 +21,7 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
        sudo dnf install git, cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel 
 
 ### Additional
-1. There is a known compatibility issue between Python3 and Vega Strike, Vega Strike was designed with Python2.7 in mind and it is important that you have the right version otherwise a work around may be required. 
-   1. Check whether python is installed and what version it is. 
-        
-        python --version
-
-   2. It should report back 2.7, you may need to install 2.7 or make an edit to the 'cmakecache.txt' generated in the build directory after the cmake command is run. An issue will be filed accordingly [#86](https://github.com/Taose/Vegastrike-taose/issues/86). [Fedora Project](https://fedoraproject.org/wiki/Changes/Python_3_as_Default#Current_status)
+1. There is a known compatibility issue between Python3 and Vega Strike, Vega Strike was designed with Python2.7 in mind and it is important that you have the right version otherwise a work around may be required. [(Work around implemented.)](https://github.com/Taose/Vegastrike-taose/issues/86)
 
 
 ## Instructions
