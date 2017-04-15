@@ -46,6 +46,23 @@ The experimental branch is the unstable version, it's not guaranteed to work or 
 
 This isn't an exact science there will obviously be exceptions, this is an open source project after all. These are really expectations rather than "rules". Hopefully following this development flow will help us catch more bugs/errors and prevent broken code from being merged. 
 
+## Testing
+Essential to getting it right the first time. 
+
+### Minimum Test Level
+This is the absolute minimum testing level for any contribution to the Vegastrike-taose project. Don't leave it to chance.
+
+1. **Cmake Level** Run cmake, this will yield any basic errors, missing files and such like.
+2. **make level** Run make, this will yield any compilation errors and warnings. 
+3. **Game Initialization** run ./vegastrike, this will run through a series of checks to get the game started.
+
+### Recommended Test Level
+This is recommended to make sure the game plays as expected. 
+
+4. **Game Run** Actually go into the game.
+
+
+
 # Designing / Image Editing
 
 Gathering new and updating existing artwork is a priority for this fork and any contributors will be welcomed. In order to make it easier for you we will attempt to counter some of the most common barriers to developing in Vegastrike. 
