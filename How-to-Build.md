@@ -18,7 +18,7 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 1. You may require `sudo` level access in order to get a number of the pre-requisites.
 2. Install cmake, compilers, python and various other necessary stuff.
 
-       sudo dnf install git, cmake, gcc, gcc-c++, python, python-devel, freeglut-devel, openal-soft-devel, SDL-devel, libvorbis-devel, libjpeg-devel, libpng-devel, expat-devel, gtk2-devel, libXmu-devel 
+       sudo dnf install git cmake gcc gcc-c++ python python-devel freeglut-devel openal-soft-devel SDL-devel libvorbis-devel libjpeg-devel libpng-devel expat-devel gtk2-devel libXmu-devel 
 
 ### Additional
 1. There is a known compatibility issue between Python3 and Vega Strike, Vega Strike was designed with Python2.7 in mind and it is important that you have the right version otherwise a work around may be required. [(Work around implemented.)](https://github.com/Taose/Vegastrike-taose/issues/86)
