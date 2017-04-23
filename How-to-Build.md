@@ -11,6 +11,10 @@ Mostly for linux users, but if you run windows, please feel free to provide a wi
 
 My information is based on a [post](https://forums.vega-strike.org/viewtopic.php?f=1&t=18088) by Klauss a long time contributor to the Vega Strike project. 
 
+### Contents
+1. [Fedora 26+](https://github.com/Taose/Vegastrike-taose/wiki/How-to-Build#fedora-26-workstation-edition)
+2. [Ubuntu 16.10+]
+
 # Fedora 26+ (Workstation Edition)
 _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome-terminal/stable/introduction.html.en) for this guide, code snippets will be provided to copy and paste exactly. Use the ctrl+shift+c and ctrl+shift+v commands to do so. We are also assuming that you are using the standard graphical installation. Please read the instructions through at least one before doing them._
 
@@ -70,3 +74,13 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 
         .bin/vegastrike
 
+# Ubuntu 16.10 (Incomplete)
+_Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome-terminal/stable/introduction.html.en) for this guide, code snippets will be provided to copy and paste exactly. Use the ctrl+shift+c and ctrl+shift+v commands to do so. We are also assuming that you are using the standard graphical installation. Please read the instructions through at least one before doing them._
+
+## Pre-requisites
+1. You may require `sudo` level access in order to get a number of the pre-requisites.
+2. Install cmake, compilers, python and various other necessary stuff.
+
+       sudo apt-get install git cmake gcc gcc-c++ python python-dev libglu1-mesa-dev freeglut3-dev mesa-common-dev install libopenal0a libopenal-dev libsdl2-dev  libvorbis-dev libjpeg-dev libpng-dev
+
+## Instructions
