@@ -63,6 +63,9 @@ This is the absolute minimum testing level for any contribution to the Vegastrik
 This is recommended to make sure the game plays as expected. 
 
 4. **Game Run** Actually go into the game.
+5. **Play Test 1** Play for 15 minutes
+6. **Play Test 2** Play for 30 minutes
+7. **Play Test 3** Play for 60 minutes
 
 
 
