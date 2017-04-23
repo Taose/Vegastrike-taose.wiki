@@ -46,6 +46,9 @@ The experimental branch is the unstable version, it's not guaranteed to work or 
 
 This isn't an exact science there will obviously be exceptions, this is an open source project after all. These are really expectations rather than "rules". Hopefully following this development flow will help us catch more bugs/errors and prevent broken code from being merged. 
 
+**Pro Tip**
+You don't necessarily need to copy the compiled binary to the bin/ each time, just create a symbolic link to skip that step - [loki1950](https://forums.vega-strike.org/viewtopic.php?p=145967#p145967)
+
 ## Testing
 Essential to getting it right the first time. 
 
