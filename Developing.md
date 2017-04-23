@@ -68,6 +68,15 @@ This is recommended to make sure the game plays as expected.
 6. **Play Test 2** Play for 30 minutes
 7. **Play Test 3** Play for 60 minutes
 
+### Logging Testing Hours
+While not essential, logging in your testing hours is a good routine for developing. Developing is great and all but sometimes our "fixes" may introduce other bugs, which is why the **Recommended Test Level** includes Testing Time. This allows us to weed out other bugs and potentially fix others. Finally it may also inspire us regarding what would make the game even better. Use the following bullet points as guidance for what to include. 
+
+* Version Tested (grab the commit number preferably)
+* How long you played for (in hours, so half an hour is 0.5, fifteen minutes is 0.25).
+* What problems you found or _felt_.
+* Anything else you feel would be useful.
+
+File these in an issue with the **Log: Testing Hours** label.
 
 
 # Designing / Image Editing
