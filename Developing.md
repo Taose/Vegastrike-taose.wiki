@@ -1,12 +1,12 @@
 # Contents
 1. [Getting Involved](https://github.com/Taose/Vegastrike-taose/wiki/Developing#getting-involved)
- 1. [Getting a Specific Directory](https://github.com/Taose/Vegastrike-taose/wiki/Developing#getting-a-specific-directory)
- 2. [Checkout the Experimental Branch](https://github.com/Taose/Vegastrike-taose/wiki/Developing#checkout-out-the-expermental-branch)
+   1. [Getting a Specific Directory](https://github.com/Taose/Vegastrike-taose/wiki/Developing#getting-a-specific-directory)
+   2. [Checkout the Experimental Branch](https://github.com/Taose/Vegastrike-taose/wiki/Developing#checkout-out-the-expermental-branch)
 2. [Coding](https://github.com/Taose/Vegastrike-taose/wiki/Developing#coding)
- 1. [Style](https://github.com/Taose/Vegastrike-taose/wiki/Developing#style)
- 2. [Flow](https://github.com/Taose/Vegastrike-taose/wiki/Developing#development-flow)
+   1. [Style](https://github.com/Taose/Vegastrike-taose/wiki/Developing#style)
+   2. [Flow](https://github.com/Taose/Vegastrike-taose/wiki/Developing#development-flow)
 3. [Design & Art](https://github.com/Taose/Vegastrike-taose/wiki/Developing#designing--image-editing)
- 1. [File Formats](https://github.com/Taose/Vegastrike-taose/wiki/Developing#file-formats)
+   1. [File Formats](https://github.com/Taose/Vegastrike-taose/wiki/Developing#file-formats)
 4. [Policies](https://github.com/Taose/Vegastrike-taose/wiki/Developing#file-formats)
 
 # Getting involved
