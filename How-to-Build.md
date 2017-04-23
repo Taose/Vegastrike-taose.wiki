@@ -13,7 +13,7 @@ My information is based on a [post](https://forums.vega-strike.org/viewtopic.php
 
 ### Contents
 1. [Fedora 26+](https://github.com/Taose/Vegastrike-taose/wiki/How-to-Build#fedora-26-workstation-edition)
-2. [Ubuntu 16.10+]
+2. [Ubuntu 16.10+](https://github.com/Taose/Vegastrike-taose/wiki/How-to-Build#ubuntu-1610-incomplete)
 
 # Fedora 26+ (Workstation Edition)
 _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome-terminal/stable/introduction.html.en) for this guide, code snippets will be provided to copy and paste exactly. Use the ctrl+shift+c and ctrl+shift+v commands to do so. We are also assuming that you are using the standard graphical installation. Please read the instructions through at least one before doing them._
