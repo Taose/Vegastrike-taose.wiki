@@ -74,6 +74,19 @@ _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome
 
         .bin/vegastrike
 
+# Ubuntu 16.04
+_Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome-terminal/stable/introduction.html.en) for this guide, code snippets will be provided to copy and paste exactly. Use the ctrl+shift+c and ctrl+shift+v commands to do so. We are also assuming that you are using the standard graphical installation. Please read the instructions through at least one before doing them._
+
+## Pre-requisites
+1. You may require `sudo` level access in order to get a number of the pre-requisites.
+2. Install cmake, compilers, python and various other necessary stuff:
+
+       sudo apt-get install git, cmake, gcc, g++, python, python-dev, libgtk2.0-dev, libglu1-mesa-dev, freeglut3-dev, mesa-common-dev, libopenal-dev, libsdl2-dev, libvorbis-dev, libjpeg-dev, libpng-dev, libxmu-dev
+
+## Instructions
+
+Follow the steps at the top of this page.
+
 # Ubuntu 16.10 (Incomplete)
 _Please Note: We will be using the [terminal](https://help.gnome.org/users/gnome-terminal/stable/introduction.html.en) for this guide, code snippets will be provided to copy and paste exactly. Use the ctrl+shift+c and ctrl+shift+v commands to do so. We are also assuming that you are using the standard graphical installation. Please read the instructions through at least one before doing them._
 
